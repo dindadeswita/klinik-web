@@ -1,0 +1,49 @@
+<h2>Kontak Kami</h2>
+<p>
+  📍 Alamat: Jl. Kesehatan No. 10, Kota Sehat, Indonesia <br>
+  ☎️ Telepon: (021) 987654 <br>
+  ✉️ Email: info@klinikdinda.id
+</p>
+
+<form onsubmit="return kirimPesan()">
+  <h3>Kirim Pesan</h3>
+  <label>Nama:</label><br>
+  <input type="text" id="nama" required><br><br>
+
+  <label>Pesan:</label><br>
+  <textarea id="pesan" rows="4" required></textarea><br><br>
+
+  <button type="submit">Kirim</button>
+</form>
+
+<script>
+function kirimPesan() {
+  let nama = document.getElementById("nama").value;
+  alert("Terima kasih " + nama + ", pesan Anda telah dikirim!");
+  return false;
+}
+</script>
+
+<style>
+form {
+  margin-top: 1rem;
+  background-color: #f4f7fb;
+  padding: 1rem;
+  border-radius: 8px;
+}
+input, textarea, button {
+  width: 100%;
+  padding: 0.5rem;
+  margin-top: 0.3rem;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+button {
+  background-color: #0078d7;
+  color: white;
+  cursor: pointer;
+}
+button:hover {
+  background-color: #005bb5;
+}
+</style>
